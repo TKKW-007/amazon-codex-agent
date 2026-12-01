@@ -1,0 +1,20 @@
+{
+  "name": "starskycodex",
+  "interface": {
+    "displayName": "亚马逊 AI 运营工作台（Codex 版） · 正式版"
+  },
+  "plugins": [
+    {
+      "name": "starsky-amazon-agent",
+      "source": {
+        "source": "local",
+        "path": "./plugins/starsky-amazon-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

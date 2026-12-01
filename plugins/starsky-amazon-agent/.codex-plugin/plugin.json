@@ -1,0 +1,34 @@
+{
+  "name": "starsky-amazon-agent",
+  "version": "1.1.0+codex-basic.20261128.1",
+  "description": "亚马逊 AI 运营工作台 系统 V2.1：S1: 选品板块、S2: 文案板块、S3: 视觉板块、S4: 广告板块、S5: 运营板块，一键启用。",
+  "author": {
+    "name": "工作台团队"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "amazon",
+    "codex",
+    "starsky",
+    "listing",
+    "ads"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "亚马逊 AI 运营工作台",
+    "shortDescription": "S1–S5 实战操作系统：先讲清问题，再投喂，再出报告。",
+    "longDescription": "把 S1: 选品板块、S2: 文案板块、S3: 视觉板块、S4: 广告板块、S5: 运营板块封装成 Codex 插件。启用后直接说「启动工作台」，从五块选择卡开始。每步用精简卡片查看结论、报告、模型提醒与下一步；验收通过后提供可复制的阶段交接口令。不替用户上传广告或改后台。",
+    "developerName": "工作台团队 · 服务方",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "启动工作台",
+      "启动工作台 S1: 选品板块。这个品能不能做？",
+      "启动工作台 S4: 广告板块。广告怎么搭，不要直接上传。",
+      "启动工作台 S5，打开店铺运营看板并检查已配置的数据来源。"
+    ]
+  }
+}
