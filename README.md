@@ -14,21 +14,21 @@
 | --- | --- | --- |
 | `S1` | **S1: 选品板块** | 市场需求验证、竞品对标、1688 货源核价、利润测算与侵权合规排查（支持标准 9 步或极速报告） |
 | `S2` | **S2: 文案板块** | 关键词清洗与分池、卖点映射、标题/五点/描述/后台搜索词撰写与合规核对 |
-| `S3` | **S3: 视觉板块** | 主副图策划、高级 A+ 页面规划、产品短视频分镜与提示词生成 |
+| `S3` | **S3: 视觉板块** | GPT 端 / Gemini 端出图通道选择、主副图策划、高级 A+ 规划、AI 人物披露与 XMP 校验、产品短视频分镜与提示词生成 |
 | `S4` | **S4: 广告板块** | 广告策略与结构搭建、广告报表诊断、Bulk 批量上传表生成与排错 |
 | `S5` | **S5: 运营板块** | 支持手动报表或领星 ERP 自动取数，完成店铺日常巡检、异常诊断与待审优化建议 |
 | `全链` | **S1 → S5 全链路** | 从零打造新品，按阶段顺序逐块推进并落盘交付物 |
 
-> 说明：所有涉及第三方市场数据（Sorftime / SIF / 西柚 / 卖家精灵）、1688 与领星 ERP 的能力，均需配合您自有的服务账号与凭据使用；所有报告默认采用**深海蓝咨询白皮书风**离线 HTML 格式输出。
+> 说明：所有涉及第三方市场数据（Sorftime / SIF / 西柚 / 卖家精灵）、1688 与领星 ERP 的能力，均需配合您自有的服务账号与凭据使用；所有报告默认采用**深海蓝咨询白皮书风**离线 HTML 格式输出。系统不预设或固定推荐模型型号，请直接在 Codex 界面按需选择模型。
 
 ---
 
-## 下载与安装（当前版本：1.0.0）
+## 下载与安装（当前版本：1.1.0）
 
 | 平台 | 安装包 | 解压后入口 |
 | --- | --- | --- |
-| **Windows** | [Amazon-Ops-Codex-1.0.0-windows.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.0.0/Amazon-Ops-Codex-1.0.0-windows.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.bat` |
-| **macOS** | [Amazon-Ops-Codex-1.0.0-macos.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.0.0/Amazon-Ops-Codex-1.0.0-macos.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.command` |
+| **Windows** | [Amazon-Ops-Codex-1.1.0-windows.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.0/Amazon-Ops-Codex-1.1.0-windows.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.bat` |
+| **macOS** | [Amazon-Ops-Codex-1.1.0-macos.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.0/Amazon-Ops-Codex-1.1.0-macos.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.command` |
 
 > 请点击上表链接下载对应平台的 ZIP 安装包；GitHub 自动生成的 `Source code.zip` / `tar.gz` 仅含文档，不能作为安装包使用。
 
@@ -42,3 +42,9 @@
 
 ## 配套文档
 - [安装与授权](docs/安装与授权.md) · [使用说明](docs/使用说明.md) · [更新与续期说明](docs/会员更新说明.md) · [数据与使用边界](docs/数据与使用边界.md) · [问题反馈](docs/问题反馈.md) · [使用条款](docs/使用条款.md)
+
+<!-- R02-J-BEGIN -->
+## S2 词库与文案
+
+S2 复用系列词库资产，逐变体查看英文、中文、埋词与计数；Search Terms 自动补足，三层合规检查通过后再复制或按本版功能审核操作。完整用法见 [使用说明](docs/使用说明.md)。
+<!-- R02-J-END -->

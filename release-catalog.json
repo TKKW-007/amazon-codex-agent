@@ -1,22 +1,22 @@
 {
   "product": "amazon-ops-codex",
   "tier": "basic",
-  "latest_preview": "1.0.0",
-  "stable_release": "1.0.0",
-  "version": "1.0.0",
-  "plugin_version": "1.0.0+codex-basic.20261121.1",
-  "updated": "2026-11-21",
-  "release_url": "https://github.com/TKKW-007/amazon-codex-agent/releases/tag/v1.0.0",
+  "latest_preview": "1.1.0",
+  "stable_release": "1.1.0",
+  "version": "1.1.0",
+  "plugin_version": "1.1.0+codex-basic.20261128.1",
+  "updated": "2026-11-28",
+  "release_url": "https://github.com/TKKW-007/amazon-codex-agent/releases/tag/v1.1.0",
   "platforms": {
     "windows": {
-      "file": "Amazon-Ops-Codex-1.0.0-windows.zip",
-      "sha256": "3e7a15ed647faa0bce7993bdd4e307f69a4beddb85f6bf7b2bb485ebc51f1f94",
-      "bytes": 6267098
+      "file": "Amazon-Ops-Codex-1.1.0-windows.zip",
+      "sha256": "8c10fda436113f6854ef36d615fc28d0a97968c054501714298666c7a27569c9",
+      "bytes": 6264103
     },
     "macos": {
-      "file": "Amazon-Ops-Codex-1.0.0-macos.zip",
-      "sha256": "162805b2b36dc72071793667afcd585539601a5a271506b30c0c6a16fe695111",
-      "bytes": 6433761
+      "file": "Amazon-Ops-Codex-1.1.0-macos.zip",
+      "sha256": "fe3cf377fbf1b88c3a36bed4e34b7fa8cda48ff0ea03d8d7802366693c2e3be9",
+      "bytes": 6430801
     }
   }
 }
