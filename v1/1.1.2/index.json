@@ -1,0 +1,11 @@
+{
+  "bytes": 4503,
+  "file": "grants.zip",
+  "generated_at": "2026-12-24T01:28:37.311965+00:00",
+  "key_id": "4db23e52a3419993aad58a53b9a5ec91",
+  "payload_sha256": "990f0c07a4d044c148715c07064b6cf5474589b2a173605e20068ee37b52f942",
+  "product": "amazon-ops-codex",
+  "schema": 1,
+  "sha256": "2593e2e5e40684cb9f53e6536ecca7287df24ba9f30719dd0810f246d98b9da4",
+  "version": "1.1.2"
+}
