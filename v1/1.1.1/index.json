@@ -1,11 +1,11 @@
 {
-  "bytes": 4501,
+  "bytes": 4502,
   "file": "grants.zip",
-  "generated_at": "2026-12-24T01:04:49.311927+00:00",
+  "generated_at": "2026-12-24T01:07:47.490481+00:00",
   "key_id": "769ce6b05f6124108b405e1c35e85552",
   "payload_sha256": "f9a4ed1991dd7ffe14c76b1aa133a8d4721289037f0fd0c96112ddab22a49c8a",
   "product": "amazon-ops-codex",
   "schema": 1,
-  "sha256": "4255cdd810a51ce26af7fe5ed4a88b675ce8142268b1a4911ed6bab14b77c7a5",
+  "sha256": "5e085b07fc7fe00888e78142851cb97c7fd210541a4d528c97c6a47383e9e349",
   "version": "1.1.1"
 }
