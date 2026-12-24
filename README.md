@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | `S1` | **S1: 选品板块** | 市场需求验证、竞品对标、1688 货源核价、利润测算与侵权合规排查（支持标准 9 步或极速报告） |
 | `S2` | **S2: 文案板块** | 关键词清洗与分池、卖点映射、标题/五点/描述/后台搜索词撰写与合规核对 |
-| `S3` | **S3: 视觉板块** | GPT 端 / Gemini 端出图通道选择、主副图策划、高级 A+ 规划、AI 人物披露与 XMP 校验、产品短视频分镜与提示词生成 |
+| `S3` | **S3: 视觉板块** | 主副图策划、高级 A+ 规划、AI 人物披露与 XMP 校验、产品短视频分镜与提示词生成；出图走 GPT/Gemini 网页端人工回填，若当前 Codex 会话真实提供图像工具也可选用，本包不集成自动生图工具 |
 | `S4` | **S4: 广告板块** | 广告策略与结构搭建、广告报表诊断、Bulk 批量上传表生成与排错 |
 | `S5` | **S5: 运营板块** | 支持手动报表或领星 ERP 自动取数，完成店铺日常巡检、异常诊断与待审优化建议 |
 | `全链` | **S1 → S5 全链路** | 从零打造新品，按阶段顺序逐块推进并落盘交付物 |
@@ -23,12 +23,12 @@
 
 ---
 
-## 下载与安装（当前版本：1.1.0）
+## 下载与安装（当前版本：1.1.1）
 
 | 平台 | 安装包 | 解压后入口 |
 | --- | --- | --- |
-| **Windows** | [Amazon-Ops-Codex-1.1.0-windows.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.0/Amazon-Ops-Codex-1.1.0-windows.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.bat` |
-| **macOS** | [Amazon-Ops-Codex-1.1.0-macos.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.0/Amazon-Ops-Codex-1.1.0-macos.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.command` |
+| **Windows** | [Amazon-Ops-Codex-1.1.1-windows.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.1/Amazon-Ops-Codex-1.1.1-windows.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.bat` |
+| **macOS** | [Amazon-Ops-Codex-1.1.1-macos.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.1/Amazon-Ops-Codex-1.1.1-macos.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.command` |
 
 > 请点击上表链接下载对应平台的 ZIP 安装包；GitHub 自动生成的 `Source code.zip` / `tar.gz` 仅含文档，不能作为安装包使用。
 
