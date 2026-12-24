@@ -23,12 +23,12 @@
 
 ---
 
-## 下载与安装（当前版本：1.1.1）
+## 下载与安装（当前版本：1.1.2）
 
 | 平台 | 安装包 | 解压后入口 |
 | --- | --- | --- |
-| **Windows** | [Amazon-Ops-Codex-1.1.1-windows.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.1/Amazon-Ops-Codex-1.1.1-windows.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.bat` |
-| **macOS** | [Amazon-Ops-Codex-1.1.1-macos.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.1/Amazon-Ops-Codex-1.1.1-macos.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.command` |
+| **Windows** | [Amazon-Ops-Codex-1.1.2-windows.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.2/Amazon-Ops-Codex-1.1.2-windows.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.bat` |
+| **macOS** | [Amazon-Ops-Codex-1.1.2-macos.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.2/Amazon-Ops-Codex-1.1.2-macos.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.command` |
 
 > 请点击上表链接下载对应平台的 ZIP 安装包；GitHub 自动生成的 `Source code.zip` / `tar.gz` 仅含文档，不能作为安装包使用。
 
