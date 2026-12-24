@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "host": "codex",
+  "product": "amazon-ops-codex",
+  "market": "amazonopscodex",
+  "plugin": "amazon-ops-workbench",
+  "license_prefix": "AMZC1",
+  "repo": "TKKW-007/amazon-codex-agent",
+  "member_branch": "codex/member-updates",
+  "app_dir": ".amazon-ops-codex",
+  "label": "亚马逊 AI 运营工作台",
+  "nav_launcher": false,
+  "mirror_file": "amazon-ops-codex.json",
+  "git_marketplace": {
+    "url": "https://github.com/TKKW-007/amazon-codex-agent.git",
+    "ref": "codex-marketplace",
+    "refs": {
+      "basic": "codex-marketplace",
+      "flagship": "codex-marketplace-flagship"
+    }
+  }
+}
