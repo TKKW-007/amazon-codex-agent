@@ -23,20 +23,29 @@
 
 ---
 
-## 下载与安装（当前版本：1.1.2）
+## 下载与安装（当前版本：1.1.3）
 
 | 平台 | 安装包 | 解压后入口 |
 | --- | --- | --- |
-| **Windows** | [Amazon-Ops-Codex-1.1.2-windows.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.2/Amazon-Ops-Codex-1.1.2-windows.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.bat` |
-| **macOS** | [Amazon-Ops-Codex-1.1.2-macos.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.2/Amazon-Ops-Codex-1.1.2-macos.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.command` |
+| **Windows** | [Amazon-Ops-Codex-1.1.3-windows.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.3/Amazon-Ops-Codex-1.1.3-windows.zip) | 新用户先运行 `申请授权.bat`。安装或升级双击 `Install.bat` |
+| **macOS** | [Amazon-Ops-Codex-1.1.3-macos.zip](https://github.com/TKKW-007/amazon-codex-agent/releases/download/v1.1.3/Amazon-Ops-Codex-1.1.3-macos.zip) | 完整解压，阅读 `00-使用说明.html`，运行 `申请授权.command` |
 
 > 请点击上表链接下载对应平台的 ZIP 安装包；GitHub 自动生成的 `Source code.zip` / `tar.gz` 仅含文档，不能作为安装包使用。
 
-### 首次安装四步走
-1. **准备环境**：安装并登录官方 Codex，准备 Python 3.11+ 与联网环境（Windows 需先安装 Git for Windows，详见 [安装与授权](docs/安装与授权.md)）。
-2. **获取申请码**：下载对应平台 ZIP 并完整解压，运行「申请授权」生成本机申请码（macOS 如遇系统拦截，请按包内 `Mac安装指导.html` 点“仍要打开”）。
-3. **提交激活**：将本机申请码发送给您的**购买服务方**，获取 **`AMZC1.`** 开头的本机授权码。
-4. **完成安装**：运行「安装与更新」按提示粘贴授权码；安装完成后重启 Codex，在产品工作目录新建会话，输入 **「启动工作台」**（输入 **「检测工作台配置」** 可核对本机环境）。
+### 从旧版升级
+
+- **Windows** 请先保存进度并完全退出 Codex。将上表的 ZIP 解压到新文件夹，双击 **`Install.bat`**。从 1.1.2 本地版或更早的市场版升级都用这个入口。无需安装 Git，也不用调整全局代理。重开 Codex，在原项目新建会话，输入「启动工作台」。
+- **macOS** 可在原市场点 Upgrade，也可使用新版安装包的 `安装与更新.command`。
+- 同一台设备上的有效会员可联网核验更新权限，请保留原授权记录。详见 [会员更新说明](docs/会员更新说明.md)。
+
+### 首次安装
+
+1. 安装并登录官方 Codex，准备 Python 3.11+ 和联网环境。
+2. 将对应平台的 ZIP 完整解压。运行「申请授权」，将本机申请码发给购买服务方，取得 `AMZC1.` 开头的本机授权码。
+3. Windows 运行 `Install.bat`，macOS 运行 `安装与更新.command`。按提示输入授权码。
+4. 重启 Codex，在产品工作目录新建会话，输入 **「启动工作台」**。Windows 用户可以在个人技能列表选择 `amazon-ops-workbench`。详见 [安装与授权](docs/安装与授权.md)。
+
+S1 极速选品如未取得市场数据，可查看 [排查步骤](docs/问题反馈.md)。工作台授权与第三方市场数据服务分开办理。
 
 ---
 
